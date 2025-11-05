@@ -58,5 +58,4 @@ This Power BI dashboard analyzes product pricing and discount trends from Flipka
 - Price trends across categories
 - Distribution of discounts by product
 
-## 🔗 Connect
-Feel free to explore, fork, or reach out for collaboration!
+
